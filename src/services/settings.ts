@@ -14,7 +14,7 @@ const ENV_API_MODEL = import.meta.env.VITE_API_MODEL as string | undefined;
 // 默认配置
 const DEFAULT_CONFIG: ApiConfig = {
   apiKey: '',
-  baseUrl: ENV_API_URL || 'https://api.tu-zi.com/v1',
+  baseUrl: ENV_API_URL || 'https://api.deepseek.com/v1',
   modelName: ENV_API_MODEL || 'gemini-3-pro-image-preview-vip',
   timeout: 10 * 60 * 1000, // 10分钟
 };

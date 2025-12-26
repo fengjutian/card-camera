@@ -172,8 +172,8 @@ function App() {
   const [showSettings, setShowSettings] = useState(false);
   const [showApiKeyWarning, setShowApiKeyWarning] = useState(false); // 是否显示 API Key 缺失警告
   const apiKeyInputRef = useRef<HTMLInputElement>(null);
-  const [tempApiUrl, setTempApiUrl] = useState('https://api.tu-zi.com/v1');
-  const [tempApiKey, setTempApiKey] = useState('');
+  const [tempApiUrl, setTempApiUrl] = useState('https://api.deepseek.com');
+  const [tempApiKey, setTempApiKey] = useState('sk-21d70072268b4de7a01186faf7683f97');
   const [tempModel, setTempModel] = useState('gemini-3-pro-image-preview-vip');
   const [tempTemplateId, setTempTemplateId] = useState('realistic');
   const [tempPrompt, setTempPrompt] = useState(DEFAULT_PROMPT_TEMPLATE);
@@ -1671,7 +1671,7 @@ function App() {
   // 保存设置
   const handleSaveSettings = () => {
     settingsManager.updateConfig({
-      baseUrl: tempApiUrl.trim() || 'https://api.tu-zi.com/v1',
+      baseUrl: tempApiUrl.trim() || 'https://api.deepseek.com',
       apiKey: tempApiKey.trim(),
       modelName: tempModel,
       customPrompt: tempPrompt,
@@ -2473,7 +2473,7 @@ function App() {
                   type="text"
                   value={tempApiUrl}
                   onChange={(e) => setTempApiUrl(e.target.value)}
-                  placeholder="https://api.tu-zi.com/v1"
+                  placeholder="https://api.deepseek.com"
                   className="input-name"
                 />
               </div>
@@ -2494,7 +2494,7 @@ function App() {
                   className={`input-name ${showApiKeyWarning ? 'highlight' : ''}`}
                 />
                 <p className="settings-hint">
-                  获取地址: <a href="https://api.tu-zi.com/token" target="_blank" rel="noopener noreferrer">https://api.tu-zi.com/token</a>
+                  获取地址: <a href="https://https://api.deepseek.com/token" target="_blank" rel="noopener noreferrer">https://https://api.deepseek.com/token</a>
                 </p>
               </div>
               <div className="settings-field">
