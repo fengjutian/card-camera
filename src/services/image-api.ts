@@ -38,7 +38,7 @@ export async function generateImage(
 
   // 构建请求体
   const data: Record<string, unknown> = {
-    model: config.modelName || 'gemini-3-pro-image-preview-vip',
+    model: config.modelName || 'deepseek-chat',
     prompt: prompt,
     response_format: 'url',
   };
@@ -58,7 +58,7 @@ export async function generateImage(
     data.quality = options.quality;
   }
 
-  const url = `${config.baseUrl}/images/generations`;
+  const url = `${config.baseUrl}`;
 
   console.log('[ImageAPI] Generating image with prompt:', prompt);
 

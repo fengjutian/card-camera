@@ -174,7 +174,7 @@ function App() {
   const apiKeyInputRef = useRef<HTMLInputElement>(null);
   const [tempApiUrl, setTempApiUrl] = useState('https://api.deepseek.com');
   const [tempApiKey, setTempApiKey] = useState('sk-21d70072268b4de7a01186faf7683f97');
-  const [tempModel, setTempModel] = useState('gemini-3-pro-image-preview-vip');
+  const [tempModel, setTempModel] = useState('deepseek-chat');
   const [tempTemplateId, setTempTemplateId] = useState('realistic');
   const [tempPrompt, setTempPrompt] = useState(DEFAULT_PROMPT_TEMPLATE);
   const [templates, setTemplates] = useState<PromptTemplate[]>(BUILT_IN_TEMPLATES);
@@ -243,7 +243,7 @@ function App() {
     const config = settingsManager.getConfig();
     setTempApiUrl(config.baseUrl);
     setTempApiKey(config.apiKey);
-    setTempModel(config.modelName || 'gemini-3-pro-image-preview-vip');
+    setTempModel(config.modelName || 'deepseek-chat');
     // 加载模板设置
     const savedTemplateId = (config as any).templateId || 'realistic';
     setTempTemplateId(savedTemplateId);
@@ -2494,7 +2494,7 @@ function App() {
                   className={`input-name ${showApiKeyWarning ? 'highlight' : ''}`}
                 />
                 <p className="settings-hint">
-                  获取地址: <a href="https://https://api.deepseek.com/token" target="_blank" rel="noopener noreferrer">https://https://api.deepseek.com/token</a>
+                  获取地址: <a href="https://api-docs.deepseek.com/zh-cn/" target="_blank" rel="noopener noreferrer">https://https://api.deepseek.com/token</a>
                 </p>
               </div>
               <div className="settings-field">

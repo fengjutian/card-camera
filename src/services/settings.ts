@@ -15,7 +15,7 @@ const ENV_API_MODEL = import.meta.env.VITE_API_MODEL as string | undefined;
 const DEFAULT_CONFIG: ApiConfig = {
   apiKey: '',
   baseUrl: ENV_API_URL || 'https://api.deepseek.com/v1',
-  modelName: ENV_API_MODEL || 'gemini-3-pro-image-preview-vip',
+  modelName: ENV_API_MODEL || 'deepseek-chat',
   timeout: 10 * 60 * 1000, // 10分钟
 };
 

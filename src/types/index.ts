@@ -21,7 +21,7 @@ export interface ImageModel {
 
 // 预定义的图像生成模型列表
 export const IMAGE_MODELS: ImageModel[] = [
-  { id: 'gemini-3-pro-image-preview-vip', name: 'Gemini 3 Pro Image VIP', description: 'Google 图像生成模型 (VIP)', provider: 'Google' },
+  { id: 'deepseek-chat', name: 'Gemini 3 Pro Image VIP', description: 'Google 图像生成模型 (VIP)', provider: 'Google' },
   { id: 'gemini-3-pro-image-preview-2k', name: 'Gemini 3 Pro Image 2K', description: 'Google 图像生成模型 (2K分辨率)', provider: 'Google' },
   { id: 'gemini-3-pro-image-preview', name: 'Gemini 3 Pro Image', description: 'Google 图像生成模型', provider: 'Google' },
 ];
