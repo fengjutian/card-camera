@@ -38,7 +38,7 @@ export async function generateImage(
 
   // 构建请求体
   const data: Record<string, unknown> = {
-    model: config.modelName || 'deepseek-chat',
+    model: config.modelName || 'wan2.5-t2i-preview',
     prompt: prompt,
     response_format: 'url',
   };
@@ -58,7 +58,7 @@ export async function generateImage(
     data.quality = options.quality;
   }
 
-  const url = `${config.baseUrl}`;
+  const url = `${config.baseUrl}/api/v1/services/aigc/multimodal-generation/generation`;
 
   console.log('[ImageAPI] Generating image with prompt:', prompt);
 

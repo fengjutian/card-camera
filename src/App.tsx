@@ -172,9 +172,9 @@ function App() {
   const [showSettings, setShowSettings] = useState(false);
   const [showApiKeyWarning, setShowApiKeyWarning] = useState(false); // 是否显示 API Key 缺失警告
   const apiKeyInputRef = useRef<HTMLInputElement>(null);
-  const [tempApiUrl, setTempApiUrl] = useState('https://api.deepseek.com');
+  const [tempApiUrl, setTempApiUrl] = useState('https://dashscope.aliyuncs.com');
   const [tempApiKey, setTempApiKey] = useState('sk-21d70072268b4de7a01186faf7683f97');
-  const [tempModel, setTempModel] = useState('deepseek-chat');
+  const [tempModel, setTempModel] = useState('wan2.5-t2i-preview');
   const [tempTemplateId, setTempTemplateId] = useState('realistic');
   const [tempPrompt, setTempPrompt] = useState(DEFAULT_PROMPT_TEMPLATE);
   const [templates, setTemplates] = useState<PromptTemplate[]>(BUILT_IN_TEMPLATES);
@@ -243,7 +243,7 @@ function App() {
     const config = settingsManager.getConfig();
     setTempApiUrl(config.baseUrl);
     setTempApiKey(config.apiKey);
-    setTempModel(config.modelName || 'deepseek-chat');
+    setTempModel(config.modelName || 'wan2.5-t2i-preview');
     // 加载模板设置
     const savedTemplateId = (config as any).templateId || 'realistic';
     setTempTemplateId(savedTemplateId);
@@ -1671,7 +1671,7 @@ function App() {
   // 保存设置
   const handleSaveSettings = () => {
     settingsManager.updateConfig({
-      baseUrl: tempApiUrl.trim() || 'https://api.deepseek.com',
+      baseUrl: tempApiUrl.trim() || 'https://dashscope.aliyuncs.com',
       apiKey: tempApiKey.trim(),
       modelName: tempModel,
       customPrompt: tempPrompt,
@@ -2473,7 +2473,7 @@ function App() {
                   type="text"
                   value={tempApiUrl}
                   onChange={(e) => setTempApiUrl(e.target.value)}
-                  placeholder="https://api.deepseek.com"
+                  placeholder="https://dashscope.aliyuncs.com"
                   className="input-name"
                 />
               </div>
@@ -2494,7 +2494,7 @@ function App() {
                   className={`input-name ${showApiKeyWarning ? 'highlight' : ''}`}
                 />
                 <p className="settings-hint">
-                  获取地址: <a href="https://api-docs.deepseek.com/zh-cn/" target="_blank" rel="noopener noreferrer">https://https://api.deepseek.com/token</a>
+                  获取地址: <a href="https://api-docs.deepseek.com/zh-cn/" target="_blank" rel="noopener noreferrer">https://https://dashscope.aliyuncs.com/token</a>
                 </p>
               </div>
               <div className="settings-field">
